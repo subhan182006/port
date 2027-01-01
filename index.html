@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Subhan | Portofolio Sistem Informasi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Loncat ke konten utama</a>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Muhammad Subhan
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="themeToggle" class="btn-icon" aria-label="Ganti ke mode terang">
+          Mode Terang
+        </button>
+        <button type="button" id="menuToggle" class="btn-icon menu-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Buka menu navigasi">
+          Menu
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Navigasi seluler">
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">Muhammad <em>Subhan</em></h1>
+          <p class="hero-tagline">Mahasiswa S1 Sistem Informasi, IT Project Management, &amp; System Analysis</p>
+          <p class="hero-summary">
+            Mahasiswa Telkom University Jakarta dengan IPK 3,82 (s/d Semester 4) serta Asisten Praktikum mata kuliah Pemodelan Proses Bisnis dan Analisis Perancangan Sistem Informasi. Berfokus pada perancangan arsitektur sistem, pengelolaan proyek perangkat lunak, dan analisis data.
+          </p>
+          <div class="hero-ctas">
+            <a href="#proyek" class="btn-primary">Lihat Proyek</a>
+            <a href="#kontak" class="btn-secondary">Hubungi Saya</a>
+          </div>
+          <div class="hero-facts">
+            <div>
+              <span class="fact-label">Kampus</span>
+              <span class="fact-value">Telkom University Jakarta</span>
+            </div>
+            <div>
+              <span class="fact-label">IPK (s/d Semester 4)</span>
+              <span class="fact-value">3,82 / 4,00</span>
+            </div>
+            <div>
+              <span class="fact-label">GitHub</span>
+              <span class="fact-value">subhan182006</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <svg viewBox="0 0 420 320" width="420" height="320" role="img" aria-label="Diagram konseptual arsitektur sistem yang menghubungkan proses bisnis, data warehouse, dan aplikasi web">
+            <rect x="0" y="0" width="420" height="320" rx="6" fill="#0D2137" />
+            <!-- Layer frames -->
+            <rect x="28" y="28" width="160" height="80" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+            <text x="44" y="60" fill="#FF8E2B" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">LAYER 01</text>
+            <text x="44" y="82" fill="#E0EAF5" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Proses Bisnis</text>
+
+            <rect x="232" y="28" width="160" height="80" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+            <text x="248" y="60" fill="#FF8E2B" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">LAYER 02</text>
+            <text x="248" y="82" fill="#E0EAF5" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Analisis Sistem</text>
+
+            <rect x="130" y="136" width="160" height="80" rx="4" fill="#122A44" stroke="#FF8E2B" stroke-width="2.5" />
+            <text x="146" y="168" fill="#FF8E2B" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">CORE</text>
+            <text x="146" y="190" fill="#E0EAF5" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Manajemen Proyek</text>
+
+            <rect x="28" y="236" width="160" height="60" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+            <text x="44" y="271" fill="#E0EAF5" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Web &amp; Aplikasi</text>
+
+            <rect x="232" y="236" width="160" height="60" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+            <text x="248" y="271" fill="#E0EAF5" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Data &amp; BI</text>
+
+            <!-- Connectors -->
+            <line x1="188" y1="68" x2="232" y2="68" stroke="#2E77AE" stroke-width="2" />
+            <line x1="108" y1="108" x2="170" y2="136" stroke="#2E77AE" stroke-width="2" />
+            <line x1="312" y1="108" x2="250" y2="136" stroke="#2E77AE" stroke-width="2" />
+            <line x1="170" y1="216" x2="108" y2="236" stroke="#FF8E2B" stroke-width="2" />
+            <line x1="250" y1="216" x2="312" y2="236" stroke="#FF8E2B" stroke-width="2" />
+          </svg>
+          <p class="hero-visual-caption">Ilustrasi alur fokus studi: dari pemodelan proses bisnis hingga implementasi aplikasi dan analitik data.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker-section" aria-label="Pita bidang keahlian">
+      <div class="ticker-wrap">
+        <div class="ticker-viewport">
+          <div id="tickerTrack" class="ticker-track">
+            <span>Information Systems<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>IT Project Management<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>System Analysis<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>Data Warehouse &amp; BI<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>BPMN &amp; ArchiMate<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>Laravel &amp; Python<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>Information Systems<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>IT Project Management<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>System Analysis<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>Data Warehouse &amp; BI<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>BPMN &amp; ArchiMate<span class="ticker-sep" aria-hidden="true">/</span></span>
+            <span>Laravel &amp; Python<span class="ticker-sep" aria-hidden="true">/</span></span>
+          </div>
+        </div>
+        <button type="button" id="tickerToggle" class="ticker-btn" aria-pressed="false">Jeda</button>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <section id="pengalaman" class="block">
+      <div class="container exp-layout">
+        <div class="exp-sticky">
+          <h2 class="section-title">Pengalaman</h2>
+          <p class="section-lead">Peran akademik dan kepemimpinan tim selama menempuh pendidikan S1 Sistem Informasi di Telkom University Jakarta.</p>
+        </div>
+
+        <div class="exp-list">
+          <article class="exp-item">
+            <div class="exp-meta">
+              <span>Semester 5</span>
+              <span>Telkom University Jakarta</span>
+            </div>
+            <h3 class="exp-role">Asisten Praktikum</h3>
+            <p class="exp-org">Pemodelan Proses Bisnis &amp; Analisis Perancangan Sistem Informasi</p>
+            <ul>
+              <li>Membimbing mahasiswa dalam penyusunan diagram proses bisnis menggunakan BPMN serta perancangan sistem informasi.</li>
+              <li>Membantu penilaian tugas praktikum berdasarkan rubrik alur proses, notasi, dan kelengkapan aktor.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-meta">
+              <span>Proyek Mata Kuliah</span>
+              <span>Tim 6 Orang (Scrum)</span>
+            </div>
+            <h3 class="exp-role">Project Manager, BloodConnect</h3>
+            <p class="exp-org">Sistem Manajemen Rantai Pasok Bank Darah Berbasis Laravel</p>
+            <ul>
+              <li>Mengatur backlog, pembagian tugas, dan koordinasi sprint tim 6 orang menggunakan Jira dan Git/GitHub.</li>
+              <li>Mendukung pengujian implementasi sistem dan memastikan alur rantai pasok pendonor berjalan sesuai kebutuhan.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="proyek" class="block">
+      <div class="container">
+        <h2 class="section-title">Proyek Pilihan</h2>
+        <p class="projects-note">Catatan: Seluruh proyek yang ditampilkan di bawah ini merupakan proyek tugas akhir semester mata kuliah.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filter kategori proyek">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Semua (5)</button>
+          <button type="button" class="filter-btn" data-filter="web-pm" aria-pressed="false">Web &amp; PM</button>
+          <button type="button" class="filter-btn" data-filter="data-bi" aria-pressed="false">Data &amp; BI</button>
+          <button type="button" class="filter-btn" data-filter="system-analysis" aria-pressed="false">System Analysis</button>
+        </div>
+
+        <div id="projectList" class="project-list">
+          <!-- 01 -->
+          <article class="project-card" data-category="web-pm">
+            <div class="project-content">
+              <p class="project-num">01</p>
+              <span class="project-cat">Web &amp; PM</span>
+              <h3 class="project-title">BloodConnect</h3>
+              <p class="project-desc">Sistem manajemen rantai pasok bank darah dan pendonor berbasis Laravel menggunakan metodologi Scrum. Berperan sebagai Project Manager yang memimpin tim berisi 6 orang.</p>
+              <ul class="project-tags">
+                <li>PHP / Laravel</li>
+                <li>Scrum &amp; Jira</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <button type="button" class="btn-secondary open-modal-btn" data-project="bloodconnect">Lihat Detail</button>
+            </div>
+            <div class="project-visual">
+              <svg viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Ilustrasi alur rantai pasok BloodConnect">
+                <rect x="0" y="0" width="320" height="200" rx="4" fill="#0D2137" />
+                <circle cx="72" cy="100" r="30" fill="#15314E" stroke="#FF8E2B" stroke-width="2.5" />
+                <circle cx="160" cy="100" r="34" fill="#15314E" stroke="#2E77AE" stroke-width="2.5" />
+                <circle cx="248" cy="100" r="30" fill="#15314E" stroke="#E0EAF5" stroke-width="2" />
+                <line x1="102" y1="100" x2="126" y2="100" stroke="#FF8E2B" stroke-width="2" />
+                <line x1="194" y1="100" x2="218" y2="100" stroke="#2E77AE" stroke-width="2" />
+                <text x="72" y="105" text-anchor="middle" fill="#E0EAF5" font-size="11" font-weight="700" font-family="Segoe UI, sans-serif">Donor</text>
+                <text x="160" y="105" text-anchor="middle" fill="#E0EAF5" font-size="11" font-weight="700" font-family="Segoe UI, sans-serif">Bank</text>
+                <text x="248" y="105" text-anchor="middle" fill="#E0EAF5" font-size="11" font-weight="700" font-family="Segoe UI, sans-serif">RS</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="project-card" data-category="data-bi">
+            <div class="project-content">
+              <p class="project-num">02</p>
+              <span class="project-cat">Data &amp; BI</span>
+              <h3 class="project-title">Dashboard Machine Learning Prediksi Glukosa</h3>
+              <p class="project-desc">Aplikasi web Streamlit (app.py) yang mengintegrasikan Linear Regression untuk prediksi glukosa dan SMOTE-balanced Naive Bayes untuk klasifikasi hasil.</p>
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>Scikit-Learn</li>
+                <li>Streamlit</li>
+              </ul>
+              <button type="button" class="btn-secondary open-modal-btn" data-project="glucose">Lihat Detail</button>
+            </div>
+            <div class="project-visual">
+              <svg viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Ilustrasi grafik regresi prediksi glukosa">
+                <rect x="0" y="0" width="320" height="200" rx="4" fill="#0D2137" />
+                <line x1="40" y1="160" x2="290" y2="160" stroke="#2E77AE" stroke-width="2" />
+                <line x1="40" y1="35" x2="40" y2="160" stroke="#2E77AE" stroke-width="2" />
+                <line x1="50" y1="145" x2="275" y2="55" stroke="#FF8E2B" stroke-width="3" />
+                <circle cx="80" cy="138" r="5" fill="#E0EAF5" />
+                <circle cx="120" cy="112" r="5" fill="#E0EAF5" />
+                <circle cx="165" cy="108" r="5" fill="#E0EAF5" />
+                <circle cx="210" cy="78" r="5" fill="#E0EAF5" />
+                <circle cx="255" cy="68" r="5" fill="#E0EAF5" />
+              </svg>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="project-card" data-category="data-bi">
+            <div class="project-content">
+              <p class="project-num">03</p>
+              <span class="project-cat">Data &amp; BI</span>
+              <h3 class="project-title">Popularitas Lagu Spotify</h3>
+              <p class="project-desc">Analisis machine learning mencakup regresi, klasifikasi, dan klastering K-Means yang dijalankan secara interaktif lewat Streamlit.</p>
+              <ul class="project-tags">
+                <li>Python &amp; Pandas</li>
+                <li>K-Means</li>
+                <li>Streamlit</li>
+              </ul>
+              <button type="button" class="btn-secondary open-modal-btn" data-project="spotify">Lihat Detail</button>
+            </div>
+            <div class="project-visual">
+              <svg viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Ilustrasi klastering K-Means popularitas lagu Spotify">
+                <rect x="0" y="0" width="320" height="200" rx="4" fill="#0D2137" />
+                <circle cx="95" cy="120" r="36" fill="none" stroke="#2E77AE" stroke-width="2" stroke-dasharray="6 4" />
+                <circle cx="220" cy="82" r="38" fill="none" stroke="#FF8E2B" stroke-width="2" stroke-dasharray="6 4" />
+                <circle cx="85" cy="110" r="5" fill="#E0EAF5" />
+                <circle cx="105" cy="128" r="5" fill="#E0EAF5" />
+                <circle cx="92" cy="134" r="5" fill="#2E77AE" />
+                <circle cx="212" cy="74" r="5" fill="#FF8E2B" />
+                <circle cx="232" cy="88" r="5" fill="#E0EAF5" />
+                <circle cx="218" cy="96" r="5" fill="#FF8E2B" />
+              </svg>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="project-card" data-category="data-bi">
+            <div class="project-content">
+              <p class="project-num">04</p>
+              <span class="project-cat">Data &amp; BI</span>
+              <h3 class="project-title">Data Warehouse KPI Keuangan E-Commerce</h3>
+              <p class="project-desc">Tugas besar mata kuliah DWBI kelompok yang mencakup perancangan star schema, alur ETL, dan penyajian enam KPI keuangan.</p>
+              <ul class="project-tags">
+                <li>Star Schema</li>
+                <li>ETL &amp; Pentaho</li>
+                <li>6 KPI Keuangan</li>
+              </ul>
+              <button type="button" class="btn-secondary open-modal-btn" data-project="dwbi">Lihat Detail</button>
+            </div>
+            <div class="project-visual">
+              <svg viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Ilustrasi star schema Data Warehouse KPI keuangan">
+                <rect x="0" y="0" width="320" height="200" rx="4" fill="#0D2137" />
+                <rect x="118" y="72" width="84" height="56" rx="4" fill="#15314E" stroke="#FF8E2B" stroke-width="2.5" />
+                <text x="160" y="104" text-anchor="middle" fill="#E0EAF5" font-size="11" font-weight="700" font-family="Segoe UI, sans-serif">Fact</text>
+                <rect x="28" y="28" width="66" height="36" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+                <rect x="226" y="28" width="66" height="36" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+                <rect x="28" y="136" width="66" height="36" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+                <rect x="226" y="136" width="66" height="36" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+                <line x1="94" y1="54" x2="118" y2="82" stroke="#2E77AE" stroke-width="2" />
+                <line x1="226" y1="54" x2="202" y2="82" stroke="#2E77AE" stroke-width="2" />
+                <line x1="94" y1="146" x2="118" y2="118" stroke="#2E77AE" stroke-width="2" />
+                <line x1="226" y1="146" x2="202" y2="118" stroke="#2E77AE" stroke-width="2" />
+              </svg>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="project-card" data-category="system-analysis">
+            <div class="project-content">
+              <p class="project-num">05</p>
+              <span class="project-cat">System Analysis</span>
+              <h3 class="project-title">Enterprise Architecture &amp; Model-Driven Engineering</h3>
+              <p class="project-desc">Pemodelan arsitektur perusahaan dan rekayasa berbasis model (K01_MDE_Laporan) yang mencakup TOGAF ADM, ArchiMate, dan BPMN.</p>
+              <ul class="project-tags">
+                <li>TOGAF ADM</li>
+                <li>ArchiMate</li>
+                <li>BPMN</li>
+              </ul>
+              <button type="button" class="btn-secondary open-modal-btn" data-project="ea-mde">Lihat Detail</button>
+            </div>
+            <div class="project-visual">
+              <svg viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Ilustrasi lapisan Enterprise Architecture">
+                <rect x="0" y="0" width="320" height="200" rx="4" fill="#0D2137" />
+                <rect x="44" y="30" width="232" height="36" rx="4" fill="#15314E" stroke="#FF8E2B" stroke-width="2" />
+                <text x="160" y="53" text-anchor="middle" fill="#E0EAF5" font-size="12" font-weight="700" font-family="Segoe UI, sans-serif">Business Layer (BPMN)</text>
+                <rect x="44" y="82" width="232" height="36" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+                <text x="160" y="105" text-anchor="middle" fill="#E0EAF5" font-size="12" font-weight="700" font-family="Segoe UI, sans-serif">Application Layer (ArchiMate)</text>
+                <rect x="44" y="134" width="232" height="36" rx="4" fill="#15314E" stroke="#2E77AE" stroke-width="2" />
+                <text x="160" y="157" text-anchor="middle" fill="#E0EAF5" font-size="12" font-weight="700" font-family="Segoe UI, sans-serif">Technology Layer (TOGAF ADM)</text>
+              </svg>
+            </div>
+          </article>
+        </div>
+
+        <div id="emptyState" class="empty-state" hidden>
+          <p>Tidak ada proyek pada kategori ini.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="keahlian" class="block">
+      <div class="container">
+        <h2 class="section-title">Keahlian &amp; Tools</h2>
+        <p class="section-lead">Perangkat dan teknologi yang digunakan dalam proyek akademik dan praktikum.</p>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Web &amp; Backend</h3>
+            <p>PHP, Laravel, Node.js, HTML, CSS, JavaScript, Vercel</p>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; BI / Machine Learning</h3>
+            <p>Python, Pandas, Scikit-Learn, Streamlit, Pentaho Data Integration</p>
+          </div>
+          <div class="skill-group">
+            <h3>System Analysis &amp; Enterprise Architecture</h3>
+            <p>BPMN, UML, ArchiMate, TOGAF ADM, Visual Paradigm</p>
+          </div>
+          <div class="skill-group">
+            <h3>Database &amp; Kolaborasi</h3>
+            <p>PostgreSQL, MariaDB, Git, GitHub, Jira, VS Code</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="kontak" class="block">
+      <div class="container">
+        <h2 class="section-title">Kontak</h2>
+        <p class="section-lead">Tersedia melalui tautan dan akun pribadi berikut.</p>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-label">Email Pribadi</span>
+            <p class="contact-value">[subhan182006@gmail.com]</p>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Instagram</span>
+            <p class="contact-value">[@Subhan_186]</p>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">GitHub</span>
+            <p class="contact-value">subhan182006</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2027 Muhammad Subhan</span>
+      <span>S1 Sistem Informasi, Telkom University Jakarta</span>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div id="modalMeta" class="modal-meta"></div>
+          <h3 id="modalTitle" class="modal-title"></h3>
+        </div>
+        <button type="button" id="modalClose" class="modal-close" aria-label="Tutup detail proyek">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
